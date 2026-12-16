@@ -6,10 +6,11 @@
 - Arthur Sousa Furtado
 - Carlos Antonio dos Santos Mello Junior
 - Emanoel Privado Mendes Leal
+- Emilly Rebeka Barroso Alves
 - Suene Michelle Miranda dos Santos
 
 **Automação:**
-- Emilly Rebeka Barroso Alves
+- Suzana dos Reis de Oliveira
 
 ## 🛠️ Ferramenta usada
 Google Sheets
@@ -61,7 +62,7 @@ Na **Praça de Alimentação, entre 20h e 22h**, após o pico de vendas registra
 |-------|-------|
 | **ponto_critico** | Praça de Alimentação, 20h - 22h |
 | **principal_motivo** | Estoque |
-| **qtd_relatos_ponto_critico** |  |
+| **qtd_relatos_ponto_critico** | 10 |
 | **variacao_vendas** | -87% |
 | **recomendacoes** | 1) Reforçar o estoque da Praça de Alimentação pelo menos 1 hora antes do pico (antes das 19h), especialmente dos produtos mais procurados. 2) Implementar um sistema de monitoramento em tempo real para acompanhar o nível de estoque durante o evento. 3) Criar um plano de reposição rápida para os itens mais vendidos durante os horários de maior movimento. |
 
